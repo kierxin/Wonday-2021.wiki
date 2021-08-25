@@ -10,7 +10,6 @@ Wonday is a clone of [Monday.com](https://monday.com/), a web application that h
 * a demo account will be available for quick login
 * when signing up, users will enter full name, email, screen name, & use case
 * error messages will be generated for invalid signup form input, & invalid login credentials
-* users must be logged in to do anything other than viewing the landing page
 
 ## 3. Main Table (4 Days)
 * users can create tasks, which are grouped (the groups are also created by the user)
