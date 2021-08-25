@@ -26,7 +26,7 @@ Wonday is a clone of [Monday.com](https://monday.com/), a web application that h
 * groups & tasks can be mass edited through selection
 * the entire main table can be filtered to just display a list of tasks assigned to one specific person
 
-## 5. Each Task Has Its Own Overview Popup (4 Days)
+## 5. Each Task Has Its Own Overview Popup (3 Days)
 * users can click on a task to view a popup window specific to the task; two sections: comments & activity log
 * each comment can be edited, deleted, liked
 * each comment shows who's liked & seen the comment, & how long ago it was posted
