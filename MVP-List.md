@@ -10,7 +10,7 @@ Wonday is a clone of [Monday.com](https://monday.com/), a web application that h
 * users that are not logged in may only view the landing page
 * a demo account will be available for quick login
 * when signing up, users will enter full name, email, screen name, & use case
-* error messages will be generated for invalid signup form input, & invalid login credentials
+* error messages will be generated for invalid signup form input, & for invalid login credentials
 
 ## 3. Main Table (4 Days)
 * users can create tasks, which are grouped (the groups are also created by the user)
@@ -22,7 +22,7 @@ Wonday is a clone of [Monday.com](https://monday.com/), a web application that h
 
 ## 4. Fancier Features of Main Table (2 Days)
 * groups can be collapsed
-* groupings can be moved up & down (when you go to move one, they all collapse)
+* groupings can be moved up & down (when user starts to move one, they all collapse)
 * groups & tasks can be mass edited through selection
 * the entire main table can be filtered to just display a list of tasks assigned to one specific person
 
