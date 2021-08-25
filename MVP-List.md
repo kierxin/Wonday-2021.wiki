@@ -1,0 +1,42 @@
+# MVP List
+
+Wonday is a clone of [Monday.com](https://monday.com/), an web application that helps teams to effectively manage their work. Projects are represented on boards, which contain grouped lists of tasks that can be created, viewed, updated, and deleted by team members.
+
+## 1. Hosting on Heroku (0.5 Days)
+
+## 2. Landing Page / Authentication (1.5 Days)
+* logged in users get auto-redirected to their project's page; otherwise, users see landing page
+* users may log in or 'get started' (sign up & then be redirected to project overview)
+* two demo accounts will be available: one for a project owner & one for a non-owner on same project
+* when signing up, users will enter full name, email, screen name, & use case
+* error messages will be generated for invalid signup form input, & invalid login credentials
+* users must be logged in to do anything other than viewing the landing page
+
+## 3. Main Table (4 Days)
+* users can create tasks, which are grouped (the groups are also created by the user)
+* tasks have columns: person, status, due date, priority level
+* tasks also have these columns: time tracking, progress tracking, long text
+* task columns can be re-arranged within each group (and can be dragged and dropped to another group)
+* groups & individual tasks within groups can be deleted
+
+## 4. Fancier Features of Main Table (2 Days)
+* groups can be collapsed
+* groupings can be moved up & down (when you go to move one, they all collapse)
+* groups & tasks can be mass edited through selection
+* the entire main table can be filtered to just display a list of tasks assigned to one specific person
+
+## 5. Each Task Has Its Own Overview Popup (4 Days)
+* users can click on a task to view a popup window specific to the task; two sections: comments & activity log
+* each comment can be edited, deleted, liked
+* each comment shows who's liked & seen the comment, & how long ago it was posted
+* in a task's activity log users can see when any user has updated any of the task's columns
+
+## 6. Timeline View (2 Days)
+* items from main table are automatically placed onto a timeline
+* user can switch tabs between main table & timeline view
+* timeline view displays each individual's items
+* items can be edited & created from timeline view
+
+## 7. Production ReadMe (.5 Days)
+
+
