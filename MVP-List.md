@@ -18,6 +18,7 @@ Wonday is a clone of [Monday.com](https://monday.com/), an web application that 
 * tasks also have these columns: time tracking, progress tracking, long text
 * task columns can be re-arranged within each group (and can be dragged and dropped to another group)
 * groups & individual tasks within groups can be deleted
+* users can invite more people as team members by entering their email address (a sign-up link is emailed for them)
 
 ## 4. Fancier Features of Main Table (2 Days)
 * groups can be collapsed
