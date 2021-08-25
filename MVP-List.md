@@ -5,9 +5,9 @@ Wonday is a clone of [Monday.com](https://monday.com/), a web application that h
 ## 1. Hosting on Heroku (0.5 Days)
 
 ## 2. Landing Page / Authentication (1.5 Days)
-* logged in users get auto-redirected to their project's page ("board")
-* users that are not logged in may only view the landing page
 * users may log in or 'get started' (sign up & then be redirected to project overview)
+* already logged in users get auto-redirected to their project's page ("board")
+* users that are not logged in may only view the landing page
 * a demo account will be available for quick login
 * when signing up, users will enter full name, email, screen name, & use case
 * error messages will be generated for invalid signup form input, & invalid login credentials
