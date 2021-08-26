@@ -6,6 +6,7 @@
 |--------------|-----------|-------------------------------|
 | `id`         | integer   | not null, unique, primary key |
 | `email`      | string    | not null, indexed, unique     |
+| `email`      | string    | not null, indexed, unique     |
 | `first_name` | string    |                               |
 | `last_name`  | string    |                               |
 | `team_id`    | integer   | not null, indexed             |
