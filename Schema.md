@@ -23,7 +23,7 @@
 | column       | data type | details                       |
 |--------------|-----------|-------------------------------|
 | `id`         | integer   | not null, unique, primary key |
-| `user_id`    | integer   | not null, indexed             |
+| `creator_id` | integer   | not null, indexed             |
 | `start_date` | datetime  |                               |
 | `due_date`   | datetime  | indexed                       |
 | `status`     | string    | indexed                       |
@@ -32,14 +32,121 @@
 | `created_at` | timestamp | not null                      |
 | `created_at` | timestamp | not null                      |
 
+`creator_id` references `users`
 
 ## `lists`
 
 | column       | data type | details                       |
 |--------------|-----------|-------------------------------|
 | `id`         | integer   | not null, unique, primary key |
-| `user_id`    | integer   | not null, indexed             |
+| `creator_id` | integer   | not null, indexed             |
 | `color`      | string    | not null, indexed             |
 | `project_id` | integer   | not null, indexed             |
 | `created_at` | timestamp | not null                      |
 | `updated_at` | timestamp | not null                      |
+
+`creator_id` references `users`
+
+## `projects`
+
+| column       | data type | details                       |
+|--------------|-----------|-------------------------------|
+| `id`         | integer   | not null, unique, primary key |
+| `creator_id` | integer   | not null, indexed             |
+| `team_id`    | integer   | not null, indexed             |
+| `created_at` | timestamp | not null                      |
+| `updated_at` | timestamp | not null                      |
+
+`creator_id` references `users`
+`projects` has a many-to-many relationship with `teams`
+
+## `teams`
+
+| column       | data type | details                       |
+|--------------|-----------|-------------------------------|
+| `id`         | integer   | not null, unique, primary key |
+| `leader_id`  | integer   | not null, indexed             |
+| `created_at` | timestamp | not null                      |
+| `updated_at` | timestamp | not null                      |
+
+`leader_id` references `users`
+
+## `comments`
+
+| column       | data type | details                       |
+|--------------|-----------|-------------------------------|
+| `id`         | integer   | not null, unique, primary key |
+| `author_id`  | integer   | not null, indexed             |
+| `task_id`    | integer   | not null, indexed             |
+| `created_at` | timestamp | not null                      |
+| `updated_at` | timestamp | not null                      |
+
+`author_id` references `users`
+
+## `likes`
+
+| column       | data type | details                       |
+|--------------|-----------|-------------------------------|
+| `id`         | integer   | not null, unique, primary key |
+| `user_id`    | integer   | not null, indexed             |
+| `comment_id` | integer   | not null, indexed             |
+| `created_at` | timestamp | not null                      |
+| `updated_at` | timestamp | not null                      |
+
+## `activities`
+
+| column       | data type | details                       |
+|--------------|-----------|-------------------------------|
+| `id`         | integer   | not null, unique, primary key |
+| `user_id`    | integer   | not null, indexed             |
+| `task_id`    | integer   | not null, indexed             |
+| `created_at` | timestamp | not null                      |
+| `updated_at` | timestamp | not null                      |
+
+## `users_tasks`
+
+| column       | data type | details                       |
+|--------------|-----------|-------------------------------|
+| `id`         | integer   | not null, unique, primary key |
+| `user_id`    | integer   | not null, indexed             |
+| `task_id`    | integer   | not null, indexed             |
+| `created_at` | timestamp | not null                      |
+| `updated_at` | timestamp | not null                      |
+
+joins table
+
+## `users_projects`
+
+| column       | data type | details                       |
+|--------------|-----------|-------------------------------|
+| `id`         | integer   | not null, unique, primary key |
+| `user_id`    | integer   | not null, indexed             |
+| `project_id` | integer   | not null, indexed             |
+| `created_at` | timestamp | not null                      |
+| `updated_at` | timestamp | not null                      |
+
+joins table
+
+## `users_teams`
+
+| column       | data type | details                       |
+|--------------|-----------|-------------------------------|
+| `id`         | integer   | not null, unique, primary key |
+| `user_id`    | integer   | not null, indexed             |
+| `team_id`    | integer   | not null, indexed             |
+| `created_at` | timestamp | not null                      |
+| `updated_at` | timestamp | not null                      |
+
+joins table
+
+## `teams_projects`
+
+| column       | data type | details                       |
+|--------------|-----------|-------------------------------|
+| `id`         | integer   | not null, unique, primary key |
+| `team_id`    | integer   | not null, indexed             |
+| `project_id` | integer   | not null, indexed             |
+| `created_at` | timestamp | not null                      |
+| `updated_at` | timestamp | not null                      |
+
+joins table
