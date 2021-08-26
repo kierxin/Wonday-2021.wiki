@@ -20,18 +20,20 @@
 
 ## `tasks`
 
-| column       | data type | details                       |
-|--------------|-----------|-------------------------------|
-| `id`         | integer   | not null, unique, primary key |
-| `creator_id` | integer   | not null, indexed             |
-| `title`      | text      | not null, indexed, max: 200   |
-| `start_date` | datetime  |                               |
-| `due_date`   | datetime  | indexed                       |
-| `status`     | string    | indexed                       |
-| `list_id`    | integer   | not null, indexed             |
-| `project_id` | integer   | not null, indexed             |
-| `created_at` | timestamp | not null                      |
-| `created_at` | timestamp | not null                      |
+| column           | data type | details                       |
+|------------------|-----------|-------------------------------|
+| `id`             | integer   | not null, unique, primary key |
+| `creator_id`     | integer   | not null, indexed             |
+| `title`          | text      | not null, indexed, max: 200   |
+| `start_date`     | datetime  |                               |
+| `due_date`       | datetime  | indexed                       |
+| `status`         | string    | indexed                       |
+| `priority_level` | string    | indexed                       |
+| `users_text`     | text      | max: 2000                     |
+| `list_id`        | integer   | not null, indexed             |
+| `project_id`     | integer   | not null, indexed             |
+| `created_at`     | timestamp | not null                      |
+| `created_at`     | timestamp | not null                      |
 
 `creator_id` references `users`
 
