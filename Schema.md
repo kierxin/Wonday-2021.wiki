@@ -10,7 +10,7 @@
 | `session_token`   | string    | not null, unique, indexed     |
 | `full_name`       | string    | indexed                       |
 | `team_id`         | integer   | not null, indexed             |
-| `role`            | string    |                               |
+| `role`            | string    | indexed                       |
 | `project_id`      | integer   | not null, indexed             |
 | `created_at`      | timestamp | not null                      |
 | `updated_at`      | timestamp | not null                      |
@@ -24,6 +24,7 @@
 |--------------|-----------|-------------------------------|
 | `id`         | integer   | not null, unique, primary key |
 | `creator_id` | integer   | not null, indexed             |
+| `title`      | text      | not null, indexed, max: 200   |
 | `start_date` | datetime  |                               |
 | `due_date`   | datetime  | indexed                       |
 | `status`     | string    | indexed                       |
@@ -53,6 +54,7 @@
 |--------------|-----------|-------------------------------|
 | `id`         | integer   | not null, unique, primary key |
 | `creator_id` | integer   | not null, indexed             |
+| `name`       | string    | not null, indexed             |
 | `team_id`    | integer   | not null, indexed             |
 | `created_at` | timestamp | not null                      |
 | `updated_at` | timestamp | not null                      |
@@ -66,6 +68,7 @@
 |--------------|-----------|-------------------------------|
 | `id`         | integer   | not null, unique, primary key |
 | `leader_id`  | integer   | not null, indexed             |
+| `name`       | string    | not null, indexed             |
 | `created_at` | timestamp | not null                      |
 | `updated_at` | timestamp | not null                      |
 
@@ -78,6 +81,7 @@
 | `id`         | integer   | not null, unique, primary key |
 | `author_id`  | integer   | not null, indexed             |
 | `task_id`    | integer   | not null, indexed             |
+| `body`       | text      | not null, max: 1000           |
 | `created_at` | timestamp | not null                      |
 | `updated_at` | timestamp | not null                      |
 
@@ -95,13 +99,14 @@
 
 ## `activities`
 
-| column       | data type | details                       |
-|--------------|-----------|-------------------------------|
-| `id`         | integer   | not null, unique, primary key |
-| `user_id`    | integer   | not null, indexed             |
-| `task_id`    | integer   | not null, indexed             |
-| `created_at` | timestamp | not null                      |
-| `updated_at` | timestamp | not null                      |
+| column        | data type | details                       |
+|---------------|-----------|-------------------------------|
+| `id`          | integer   | not null, unique, primary key |
+| `user_id`     | integer   | not null, indexed             |
+| `task_id`     | integer   | not null, indexed             |
+| `description` | varchar   | not null, indexed             |
+| `created_at`  | timestamp | not null                      |
+| `updated_at`  | timestamp | not null                      |
 
 ## `users_tasks`
 
