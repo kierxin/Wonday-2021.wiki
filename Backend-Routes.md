@@ -46,6 +46,12 @@
 
 -   `DELETE  /api/tasks/task_id/columns/:id`  users may delete columns, which belong to tasks
 
+
+#### CELLS
+
+-   `PATCH  /api/tasks/:task_id/columns/:column_id/cells/:id`  users may update the contents of a cell for a task, under a specific column
+
+
 #### LISTS
 
 -   `GET  /api/projects/:project_id/lists`  projects appear as lists of tasks
