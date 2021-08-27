@@ -44,6 +44,8 @@
 | `task_id`    | integer   | not null, indexed             |
 | `type`       | string    | not null, indexed             |
 | `restricted` | boolean   | not null, default: false      |
+| `created_at` | timestamp | not null                      |
+| `updated_at` | timestamp | not null                      |
 
 index on `[:task_id, :id], unique: true`
 
