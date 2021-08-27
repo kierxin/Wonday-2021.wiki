@@ -40,8 +40,6 @@
 
 #### COLUMNS
 
--   `GET  /api/tasks/task_id/columns`  view all of a task's columns
-
 -   `POST  /api/tasks/task_id/columns/:id`  users may create columns, which belong to tasks
 
 -   `PATCH  /api/tasks/task_id/columns/:id`  users may modify columns, which belong to tasks
