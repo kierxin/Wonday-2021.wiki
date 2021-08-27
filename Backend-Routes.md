@@ -49,7 +49,7 @@
 
 #### CELLS
 
--   `PATCH  /api/tasks/:task_id/columns/:column_id/cells/:id`  users may update the contents of a cell for a task, under a specific column
+-   `PATCH  /api/tasks/:task_id/columns/:column_id/cells/:id`  users may update a cell for a task, under a specific column
 
 
 #### LISTS
