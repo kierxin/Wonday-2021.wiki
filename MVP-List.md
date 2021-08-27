@@ -40,4 +40,7 @@ Wonday is a clone of [Monday.com](https://monday.com/), a web application that h
 
 ## 7. Production ReadMe (.5 Days)
 
-
+## Bonuses
+* entire app searchable
+* permissions settings for projects and columns
+* integration/automation
