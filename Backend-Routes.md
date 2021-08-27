@@ -1,10 +1,18 @@
-SESSION
+# Backend Routes
+
+## HTML
+
+- `GET /StaticPagesController#Root`
+
+## API Endpoints
+
+#### SESSION
 
 -   `POST  /api/session`  login
 
 -   `DELETE /api/session`  logout
 
-USERS
+#### USERS
 
 -   `GET  /api/users/:id`  if @user == current_user, shows user's most recently viewed project
 
@@ -18,7 +26,7 @@ USERS
 
 -   `PATCH  /api/users/id`  edit a user (only if @user == current_user)
 
-TASKS
+#### TASKS
 
 -   `GET  /api/users/:user_id/tasks`  users may filter tasks by user assigned to do them
 
@@ -30,7 +38,7 @@ TASKS
 
 -   `DELETE  /api/lists/:list_id/tasks/:id`  users may delete tasks, which are grouped in lists
 
-COLUMNS
+#### COLUMNS
 
 -   `GET  /api/tasks/task_id/columns`  view all of a task's columns
 
@@ -40,7 +48,7 @@ COLUMNS
 
 -   `DELETE  /api/tasks/task_id/columns/:id`  users may delete columns, which belong to tasks
 
-LISTS
+#### LISTS
 
 -   `GET  /api/projects/:project_id/lists`  projects appear as lists of tasks
 
@@ -50,7 +58,7 @@ LISTS
 
 -   `DELETE  /api/projects/:project_id/lists/:id`  users may delete lists in a project
 
-PROJECTS
+#### PROJECTS
 
 -   `GET  /api/users/:user_id/projects`  each user may view projects they're a part of
 
@@ -64,7 +72,7 @@ PROJECTS
 
 -   `DELETE  /api/projects/:id`  a project's creator may delete that project
 
-TEAMS
+#### TEAMS
 
 -   `GET  /api/users/:user_id/teams`  each user may view teams they belong to
 
@@ -74,7 +82,7 @@ TEAMS
 
 -   `PATCH  /api/teams/:id`  a team's leader may modify that team
 
-COMMENTS
+#### COMMENTS
 
 -   `GET  /api/task/:task_id/comments`  clicking a task pops open a window that displays all comments on the task
 
@@ -86,12 +94,12 @@ COMMENTS
 
 -   `DELETE  /api/task/:task_id/comments/:id`  users may delete their own comments / and the project leader may delete all comments
 
-LIKES
+#### LIKES
 
 -   `POST  /api/comments/:comment_id/likes`  users may like a comment
 
 -   `DELETE  /api/comments/:comment_id/likes/:id`  users may unlike a comment
 
-ACTIVITIES
+#### ACTIVITIES
 
 -   `GET  /api/tasks/:task_id/activities`  users may view the activity log for a task
