@@ -17,7 +17,6 @@
 
 `users` has many-to-many relationships with `tasks`, `teams`, & `projects`
 
-
 ## `tasks`
 
 | column           | data type | details                       |
@@ -36,6 +35,17 @@
 | `created_at`     | timestamp | not null                      |
 
 `creator_id` references `users`
+
+## `columns`
+
+| column       | data type | details                       |
+|--------------|-----------|-------------------------------|
+| `id`         | integer   | not null, unique, primary key |
+| `task_id`    | integer   | not null, indexed             |
+| `type`       | string    | not null, indexed             |
+| `restricted` | boolean   | not null, default: false      |
+
+index on `[:task_id, :id], unique: true`
 
 ## `lists`
 
