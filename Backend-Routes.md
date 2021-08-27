@@ -84,8 +84,6 @@
 
 -   `GET  /api/task/:task_id/comments`  clicking a task pops open a window that displays all comments on the task
 
--   `GET  /api/task/:task_id/comments/:id`  users can see details about each comment (likes, views, author, task)
-
 -   `POST  /api/task/:task_id/comments/:id`  users may comment on a task
 
 -   `PATCH  /api/task/:task_id/comments/:id`  users may edit their own comments / and the project leader may edit all comments
