@@ -53,6 +53,7 @@
             * `viewsNavBar` click a view to switch to it
                 * `mainTableBtn`
                 * `timelineBtn`
+                * `boardHeadingCollapseBtn` click to toggle boardHeading (height: 0)
         * `boardContent`
             * `boardContentOptionsBar`
                 * `addItemBtn`
@@ -89,7 +90,6 @@
                         * `userTimeline`
                             * `userTimelineSummary` displays user's name, startDate of earliest task, endDate of final task, & number of days between startDate and endDate
                             * `userTimelineItem`
-            * `boardHeadingCollapseBtn` click to toggle boardHeading (height: 0)
 ### Modals
 
 
