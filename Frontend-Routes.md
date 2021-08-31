@@ -67,10 +67,11 @@
             * `mainTableViewTab` (IF in Main Table View)
                 * `taskTitleBar` left-sidebar with higher z-index; on horizontal page scroll, has bg-color of white and opacity .9
                     * `groupHeading`
+                        * `groupDragBtn`
                         * `groupDropdownBtn` click to view options
                             * `groupOptions` collapseThisGroup, collapseAllGroups, selectAllTasks, addGroup, changeGroupColor, deleteGroup
                         * `groupTitle` text-input; click to edit
-                            * `taskTitle` text-input; must hover for editTaskTitleBtn, then click that to edit title; else, opens _taskModal_
+                            * `taskTitle` draggable; text-input; must hover for editTaskTitleBtn, then click that to edit title; else, opens _taskModal_
                             * `editTaskBtn`
                             * `taskConversationBtn` shows number of comments on task; click to open _taskModal_
                 * `groupColumnsContainer` flexbox; side-scrolls once there's horizontal overflow; gains 100% width on scroll & leaves document flow; lower z-index
