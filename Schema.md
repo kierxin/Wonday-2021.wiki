@@ -1,6 +1,4 @@
-# Schema
-
-## `users`
+### `users`
 
 | column            | data type | details                       |
 |-------------------|-----------|-------------------------------|
@@ -16,7 +14,7 @@
 
 `users` has many-to-many relationships with `tasks` & `boards`
 
-## `tasks`
+### `tasks`
 
 | column           | data type | details                       |
 |------------------|-----------|-------------------------------|
@@ -35,7 +33,7 @@
 
 `creator_id` references `users`
 
-## `columns`
+### `columns`
 
 | column       | data type | details                       |
 |--------------|-----------|-------------------------------|
@@ -48,7 +46,7 @@
 
 index on `[:task_id, :id], unique: true`
 
-## `lists`
+### `lists`
 
 | column       | data type | details                       |
 |--------------|-----------|-------------------------------|
@@ -61,7 +59,7 @@ index on `[:task_id, :id], unique: true`
 
 `creator_id` references `users`
 
-## `boards`
+### `boards`
 
 | column         | data type | details                       |
 |----------------|-----------|-------------------------------|
@@ -76,7 +74,7 @@ index on `[:task_id, :id], unique: true`
 `creator_id` references `users`
 `columns_list` 
 
-## `comments`
+### `comments`
 
 | column       | data type | details                       |
 |--------------|-----------|-------------------------------|
@@ -89,7 +87,7 @@ index on `[:task_id, :id], unique: true`
 
 `author_id` references `users`
 
-## `likes`
+### `likes`
 
 | column       | data type | details                       |
 |--------------|-----------|-------------------------------|
@@ -99,7 +97,7 @@ index on `[:task_id, :id], unique: true`
 | `created_at` | timestamp | not null                      |
 | `updated_at` | timestamp | not null                      |
 
-## `activities`
+### `activities`
 
 | column        | data type | details                       |
 |---------------|-----------|-------------------------------|
@@ -110,7 +108,7 @@ index on `[:task_id, :id], unique: true`
 | `created_at`  | timestamp | not null                      |
 | `updated_at`  | timestamp | not null                      |
 
-## `users_tasks`
+### `users_tasks`
 
 | column       | data type | details                       |
 |--------------|-----------|-------------------------------|
@@ -122,7 +120,7 @@ index on `[:task_id, :id], unique: true`
 
 joins table
 
-## `workspace`
+### `workspace`
 
 | column       | data type | details                       |
 |--------------|-----------|-------------------------------|
