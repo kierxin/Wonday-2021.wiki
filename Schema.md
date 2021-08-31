@@ -24,6 +24,7 @@
 | `id`             | integer   | not null, unique, primary key |
 | `creator_id`     | integer   | not null, indexed             |
 | `title`          | text      | not null, indexed, max: 200   |
+| `type`           | text      | not null, indexed             |
 | `start_date`     | datetime  |                               |
 | `due_date`       | datetime  | indexed                       |
 | `status`         | string    | indexed                       |
@@ -64,17 +65,19 @@ index on `[:task_id, :id], unique: true`
 
 ## `projects`
 
-| column       | data type | details                       |
-|--------------|-----------|-------------------------------|
-| `id`         | integer   | not null, unique, primary key |
-| `creator_id` | integer   | not null, indexed             |
-| `name`       | string    | not null, indexed             |
-| `team_id`    | integer   | not null, indexed             |
-| `created_at` | timestamp | not null                      |
-| `updated_at` | timestamp | not null                      |
+| column        | data type | details                       |
+|---------------|-----------|-------------------------------|
+| `id`          | integer   | not null, unique, primary key |
+| `creator_id`  | integer   | not null, indexed             |
+| `name`        | string    | not null, indexed             |
+| `team_id`     | integer   | not null, indexed             |
+| `columns_list`| array     | not null, indexed             |
+| `created_at`  | timestamp | not null                      |
+| `updated_at`  | timestamp | not null                      |
 
 `creator_id` references `users`
 `projects` has a many-to-many relationship with `teams`
+`columns_list` 
 
 ## `teams`
 
