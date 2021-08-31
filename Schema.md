@@ -19,7 +19,7 @@
 |------------------|-----------|-------------------------------|
 | `id`             | integer   | not null, unique, primary key |
 | `title`          | text      | not null, indexed, max: 200   |
-| `start_date`     | datetime  |                               |
+| `start_date`     | datetime  | indexed                       |
 | `due_date`       | datetime  | indexed                       |
 | `status`         | string    | indexed                       |
 | `priority_level` | string    | indexed                       |
