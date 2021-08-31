@@ -66,10 +66,28 @@
         "priority_level": "high",
         "list_id": 5,
         "board_id": 2,
-      },
+      }
     },
 
     columns: {
+      "3": {
+        "id": 3,
+        "task_id": "84",
+        "type": "status",
+        "restricted": "false"
+      },
+      "5": {
+        "id": 5,
+        "task_id": "12",
+        "type": "timeline",
+        "restricted": "true"
+      },
+      "2": {
+        "id": 2,
+        "task_id": "29",
+        "type": "people",
+        "restricted": "true"
+      }
     },
 
     lists: {
