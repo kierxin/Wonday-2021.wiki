@@ -10,7 +10,7 @@
 | `session_token`   | string    | not null, unique, indexed     |
 | `full_name`       | string    | indexed                       |
 | `role`            | string    | indexed                       |
-| `board_id`        | integer   | not null, indexed             |
+| `workspace_id`    | integer   | not null, indexed             |
 | `created_at`      | timestamp | not null                      |
 | `updated_at`      | timestamp | not null                      |
 
@@ -63,14 +63,15 @@ index on `[:task_id, :id], unique: true`
 
 ## `boards`
 
-| column        | data type | details                       |
-|---------------|-----------|-------------------------------|
-| `id`          | integer   | not null, unique, primary key |
-| `creator_id`  | integer   | not null, indexed             |
-| `name`        | string    | not null, indexed             |
-| `columns_list`| array     | not null, indexed             |
-| `created_at`  | timestamp | not null                      |
-| `updated_at`  | timestamp | not null                      |
+| column         | data type | details                       |
+|----------------|-----------|-------------------------------|
+| `id`           | integer   | not null, unique, primary key |
+| `creator_id`   | integer   | not null, indexed             |
+| `workspace_id` | integer   | not null, indexed             |
+| `name`         | string    | not null, indexed             |
+| `columns_list` | array     | not null, indexed             |
+| `created_at`   | timestamp | not null                      |
+| `updated_at`   | timestamp | not null                      |
 
 `creator_id` references `users`
 `columns_list` 
@@ -121,12 +122,12 @@ index on `[:task_id, :id], unique: true`
 
 joins table
 
-## `users_boards`
+## `workspace`
 
 | column       | data type | details                       |
 |--------------|-----------|-------------------------------|
 | `id`         | integer   | not null, unique, primary key |
-| `user_id`    | integer   | not null, indexed             |
+| `leader_id`  | integer   | not null, indexed             |
 | `board_id`   | integer   | not null, indexed             |
 | `created_at` | timestamp | not null                      |
 | `updated_at` | timestamp | not null                      |
