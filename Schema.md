@@ -11,11 +11,11 @@
 | `full_name`       | string    | indexed                       |
 | `team_id`         | integer   | not null, indexed             |
 | `role`            | string    | indexed                       |
-| `project_id`      | integer   | not null, indexed             |
+| `board_id`        | integer   | not null, indexed             |
 | `created_at`      | timestamp | not null                      |
 | `updated_at`      | timestamp | not null                      |
 
-`users` has many-to-many relationships with `tasks`, `teams`, & `projects`
+`users` has many-to-many relationships with `tasks`, `teams`, & `boards`
 
 ## `tasks`
 
@@ -30,7 +30,7 @@
 | `status`         | string    | indexed                       |
 | `priority_level` | string    | indexed                       |
 | `list_id`        | integer   | not null, indexed             |
-| `project_id`     | integer   | not null, indexed             |
+| `board_id`       | integer   | not null, indexed             |
 | `created_at`     | timestamp | not null                      |
 | `created_at`     | timestamp | not null                      |
 
@@ -56,13 +56,13 @@ index on `[:task_id, :id], unique: true`
 | `id`         | integer   | not null, unique, primary key |
 | `creator_id` | integer   | not null, indexed             |
 | `color`      | string    | not null, indexed             |
-| `project_id` | integer   | not null, indexed             |
+| `board  _id` | integer   | not null, indexed             |
 | `created_at` | timestamp | not null                      |
 | `updated_at` | timestamp | not null                      |
 
 `creator_id` references `users`
 
-## `projects`
+## `boards`
 
 | column        | data type | details                       |
 |---------------|-----------|-------------------------------|
@@ -75,7 +75,7 @@ index on `[:task_id, :id], unique: true`
 | `updated_at`  | timestamp | not null                      |
 
 `creator_id` references `users`
-`projects` has a many-to-many relationship with `teams`
+`boards` has a many-to-many relationship with `teams`
 `columns_list` 
 
 ## `teams`
@@ -136,13 +136,13 @@ index on `[:task_id, :id], unique: true`
 
 joins table
 
-## `users_projects`
+## `users_boards`
 
 | column       | data type | details                       |
 |--------------|-----------|-------------------------------|
 | `id`         | integer   | not null, unique, primary key |
 | `user_id`    | integer   | not null, indexed             |
-| `project_id` | integer   | not null, indexed             |
+| `board_id`   | integer   | not null, indexed             |
 | `created_at` | timestamp | not null                      |
 | `updated_at` | timestamp | not null                      |
 
@@ -160,13 +160,13 @@ joins table
 
 joins table
 
-## `teams_projects`
+## `teams_boards`
 
 | column       | data type | details                       |
 |--------------|-----------|-------------------------------|
 | `id`         | integer   | not null, unique, primary key |
 | `team_id`    | integer   | not null, indexed             |
-| `project_id` | integer   | not null, indexed             |
+| `board_id`   | integer   | not null, indexed             |
 | `created_at` | timestamp | not null                      |
 | `updated_at` | timestamp | not null                      |
 
