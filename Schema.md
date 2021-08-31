@@ -19,7 +19,6 @@
 | column           | data type | details                       |
 |------------------|-----------|-------------------------------|
 | `id`             | integer   | not null, unique, primary key |
-| `creator_id`     | integer   | not null, indexed             |
 | `title`          | text      | not null, indexed, max: 200   |
 | `type`           | text      | not null, indexed             |
 | `start_date`     | datetime  |                               |
@@ -53,7 +52,7 @@ index on `[:task_id, :id], unique: true`
 | `id`         | integer   | not null, unique, primary key |
 | `creator_id` | integer   | not null, indexed             |
 | `color`      | string    | not null, indexed             |
-| `board  _id` | integer   | not null, indexed             |
+| `board_id`   | integer   | not null, indexed             |
 | `created_at` | timestamp | not null                      |
 | `updated_at` | timestamp | not null                      |
 
