@@ -119,7 +119,7 @@ index on `[:task_id, :id], unique: true`
 
 joins table
 
-### `workspace`
+### `workspaces`
 
 | column       | data type | details                       |
 |--------------|-----------|-------------------------------|
