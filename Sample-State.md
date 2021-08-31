@@ -10,8 +10,8 @@
         "full_name": "Zariah Hopper",
         "workspace_id": "2"
       },
-      "324": {
-        "id": 1112, 
+      "9": {
+        "id": 9, 
         "email": "phillip@reynholm.com"
       },
       "12": {
@@ -25,16 +25,16 @@
         "email": "humberto@organi.test",
         "workspace_id": "2"
       },
-      "52": {
-        "id": 52, 
+      "15": {
+        "id": 15, 
         "email": "willhercules@gmail.com",
         "full_name": "Hercules Willis"
       }
     },
 
     tasks: {
-      "84": {
-        "id": 84,
+      "24": {
+        "id": 24,
         "title": "Reach out to Jenna from partner company about pooling some resources",
         "start_date": "08/26/21",
         "due_date": "08/30/21",
@@ -55,7 +55,7 @@
         "status": "done",
         "priority_level": "low",
         "list_id": 2,
-        "board_id": 3,
+        "board_id": 11,
       },
       "29": {
         "id": 29,
@@ -91,15 +91,61 @@
     },
 
     lists: {
+      "12": {
+        "id": "12",
+        "creator_id": 8,
+        "color": "green",
+        "board_id": 11
+      },
+      "6": {
+        "id": "6",
+        "creator_id": 12,
+        "color": "yellow",
+        "board_id": 4
+      }
     },
 
     boards: {
+      "11": {
+        "id": 11,
+        "creator_id": 8,
+        "workspace_id": 3,
+        "name": "September Project"
+      },
+      "6": {
+        "id": 6,
+        "creator_id": 5,
+        "workspace_id": 2,
+        "name": "Ant Colony Game"
+      }
     },
 
     comments: {
+      "10": {
+        "id": 10,
+        "author_id": 12,
+        "task_id": 19,
+        "body": "This is a great idea! Maybe we could even make it possible for users to edit their own stuff."
+      },
+      "23": {
+        "id": 23,
+        "author_id": 8,
+        "task_id": 19,
+        "body": "Glad this was brought up - I'll get right on it."
+      }
     },
 
     likes: {
+      "3": {
+        "id": 3,
+        "user_id": 12,
+        "comment_id": 16
+      },
+      "18": {
+        "id": 18,
+        "user_id": 5,
+        "comment_id": 13
+      }
     },
 
     activities: {
