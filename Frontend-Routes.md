@@ -62,6 +62,7 @@
                 * `boardContentSearchBar`
                 * `filterByPerson`
             * `group`
+                * WORK IN PROGRESS! (If this sentence is still here, then I forgot to finish this design doc!)
 * `workspaces/:workspaceId`
     * `workspaceBanner`
     * `workspaceHeading`
