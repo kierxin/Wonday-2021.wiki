@@ -91,6 +91,8 @@
                             * `userTimelineSummary` displays user's name, startDate of earliest task, endDate of final task, & number of days between startDate and endDate
                             * `userTimelineItem`
 ### Modals
-boardCreationModal
-inviteByEmailModal
-taskModal
+* boardCreationModal
+* inviteByEmailModal
+* taskModal
+* addColumnsModal
+* taskColumnModal
