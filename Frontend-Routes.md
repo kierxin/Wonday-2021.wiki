@@ -29,6 +29,9 @@
 ***
 
 ## MainComponent (visible only to logged-in users)
+
+> Note: In the following list, I've factored in the ability to create/view different workspaces. However, I plan to make it possible for one user to have multiple workspaces only if there seems to be enough time to do that after I've done all the board functionality (boards would belong to workspaces). If I don't have the time to have multiple workspaces, then there will still be the `workspaceSidebar` but there will not be a `workspaceDropdown` or `/workspaces/:workspaceId`.
+
 * `/boards/:boardId` the main part of the page
     * `workspaceSidebar`
         * `workspaceSidebarCollapseBtn`
