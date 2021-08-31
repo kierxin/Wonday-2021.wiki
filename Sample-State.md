@@ -33,8 +33,8 @@
     },
 
     tasks: {
-      "214": {
-        "id": 214,
+      "84": {
+        "id": 84,
         "title": "Reach out to Jenna from partner company about pooling some resources",
         "start_date": "08/26/21",
         "due_date": "08/30/21",
@@ -42,6 +42,30 @@
         "priority_level": "medium",
         "list_id": 18,
         "board_id": 6,
+      },
+      "7": {
+        "id": 7,
+        "title": "Complete wireframe for new app concept",
+        "list_id": 3,
+        "board_id": 6,
+      },
+      "12": {
+        "id": 12,
+        "title": "Email tech support about resolving software issue",
+        "status": "done",
+        "priority_level": "low",
+        "list_id": 2,
+        "board_id": 3,
+      },
+      "29": {
+        "id": 29,
+        "title": "Figure out why device side light doesn't turn off when expected",
+        "start_date": "08/26/21",
+        "due_date": "08/30/21",
+        "status": "stuck",
+        "priority_level": "high",
+        "list_id": 5,
+        "board_id": 2,
       },
     },
 
