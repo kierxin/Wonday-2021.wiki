@@ -99,6 +99,7 @@ index on `[:task_id, :id], unique: true`
 | `id`          | integer   | not null, unique, primary key |
 | `user_id`     | integer   | not null, indexed             |
 | `task_id`     | integer   | not null, indexed             |
+| `time_ago`    | string    | not null                      |
 | `description` | varchar   | not null, indexed             |
 | `created_at`  | timestamp | not null                      |
 | `updated_at`  | timestamp | not null                      |
