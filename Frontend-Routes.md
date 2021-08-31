@@ -94,16 +94,6 @@
                             * `userTimelineSummary` displays user's name, startDate of earliest task, endDate of final task, & number of days between startDate and endDate
                             * `userTimelineItem`
             * `boardHeadingCollapseBtn` click to toggle boardHeading (height: 0)
-* `workspaces/:workspaceId`
-    * `workspaceBanner`
-    * `workspaceHeading`
-        * `workspaceTitle` text-input; click to rename title
-        * `workspaceDescription` text-input; click to add/edit description
-    * `workspaceMain`
-        * `workspaceTabs`
-            * `workspaceBoards`
-            * `workspaceMembers`
-        * `workspaceContent` list; items displayed depend on which of the workspaceTabs is active
 ### Modals
 
 
