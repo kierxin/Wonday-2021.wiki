@@ -29,7 +29,6 @@
 | `due_date`       | datetime  | indexed                       |
 | `status`         | string    | indexed                       |
 | `priority_level` | string    | indexed                       |
-| `users_text`     | text      | max: 2000                     |
 | `list_id`        | integer   | not null, indexed             |
 | `project_id`     | integer   | not null, indexed             |
 | `created_at`     | timestamp | not null                      |
