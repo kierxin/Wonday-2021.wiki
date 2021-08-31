@@ -28,8 +28,6 @@
 | `created_at`     | timestamp | not null                      |
 | `created_at`     | timestamp | not null                      |
 
-`creator_id` references `users`
-
 ### `columns`
 
 | column       | data type | details                       |
