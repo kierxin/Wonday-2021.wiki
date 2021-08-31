@@ -24,12 +24,13 @@
 * `/login`
     * `login form`
 * `/signup`
-    * `signup form`
+    * `signup form` on successful submit, redirects to `/addWorkspace`
 
 ***
 
 ## MainComponent (visible only to logged-in users)
 
+* `/addWorkspace` only shown to logged-in users that don't have any workspaces
 * `/boards/:boardId` the main part of the page
     * `workspaceSidebar`
         * `workspaceSidebarCollapseBtn`
