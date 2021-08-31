@@ -30,6 +30,8 @@
 
 ## MainComponent (visible only to logged-in users)
 
+> Note: I'll only do `/workspaces/workspaceId` if I'm running ahead of schedule while doing my 3rd or 4th [Wonday MVPs](https://github.com/kierxin/Wonday/wiki/MVP-List). The Workspace components would have very similar Board counterparts (for example, Board also has editable title and description fields, as well as a members list).
+
 * `/boards/:boardId` the main part of the page
     * `workspaceSidebar`
         * `workspaceSidebarCollapseBtn`
