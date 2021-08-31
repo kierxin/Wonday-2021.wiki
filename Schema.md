@@ -7,7 +7,6 @@
 | `password_digest` | string    | not null                      |
 | `session_token`   | string    | not null, unique, indexed     |
 | `full_name`       | string    | indexed                       |
-| `role`            | string    | indexed                       |
 | `workspace_id`    | integer   | not null, indexed             |
 | `created_at`      | timestamp | not null                      |
 | `updated_at`      | timestamp | not null                      |
