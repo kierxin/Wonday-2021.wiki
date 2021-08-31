@@ -54,9 +54,9 @@
                 * `timelineBtn`
         * `boardContent`
             * `boardContentOptionsBar`
-                * `newItemBtn`
-                * `newItemDropdownBtn`
-                    * `newGroupOption`
+                * `addItemBtn`
+                * `addItemDropdownBtn`
+                    * `addGroupOption`
                 * `boardContentSearchBar`
                 * `filterByPerson`
             * `group`
