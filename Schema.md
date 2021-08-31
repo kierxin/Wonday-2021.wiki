@@ -9,13 +9,12 @@
 | `password_digest` | string    | not null                      |
 | `session_token`   | string    | not null, unique, indexed     |
 | `full_name`       | string    | indexed                       |
-| `team_id`         | integer   | not null, indexed             |
 | `role`            | string    | indexed                       |
 | `board_id`        | integer   | not null, indexed             |
 | `created_at`      | timestamp | not null                      |
 | `updated_at`      | timestamp | not null                      |
 
-`users` has many-to-many relationships with `tasks`, `teams`, & `boards`
+`users` has many-to-many relationships with `tasks` & `boards`
 
 ## `tasks`
 
@@ -69,26 +68,12 @@ index on `[:task_id, :id], unique: true`
 | `id`          | integer   | not null, unique, primary key |
 | `creator_id`  | integer   | not null, indexed             |
 | `name`        | string    | not null, indexed             |
-| `team_id`     | integer   | not null, indexed             |
 | `columns_list`| array     | not null, indexed             |
 | `created_at`  | timestamp | not null                      |
 | `updated_at`  | timestamp | not null                      |
 
 `creator_id` references `users`
-`boards` has a many-to-many relationship with `teams`
 `columns_list` 
-
-## `teams`
-
-| column       | data type | details                       |
-|--------------|-----------|-------------------------------|
-| `id`         | integer   | not null, unique, primary key |
-| `leader_id`  | integer   | not null, indexed             |
-| `name`       | string    | not null, indexed             |
-| `created_at` | timestamp | not null                      |
-| `updated_at` | timestamp | not null                      |
-
-`leader_id` references `users`
 
 ## `comments`
 
@@ -142,30 +127,6 @@ joins table
 |--------------|-----------|-------------------------------|
 | `id`         | integer   | not null, unique, primary key |
 | `user_id`    | integer   | not null, indexed             |
-| `board_id`   | integer   | not null, indexed             |
-| `created_at` | timestamp | not null                      |
-| `updated_at` | timestamp | not null                      |
-
-joins table
-
-## `users_teams`
-
-| column       | data type | details                       |
-|--------------|-----------|-------------------------------|
-| `id`         | integer   | not null, unique, primary key |
-| `user_id`    | integer   | not null, indexed             |
-| `team_id`    | integer   | not null, indexed             |
-| `created_at` | timestamp | not null                      |
-| `updated_at` | timestamp | not null                      |
-
-joins table
-
-## `teams_boards`
-
-| column       | data type | details                       |
-|--------------|-----------|-------------------------------|
-| `id`         | integer   | not null, unique, primary key |
-| `team_id`    | integer   | not null, indexed             |
 | `board_id`   | integer   | not null, indexed             |
 | `created_at` | timestamp | not null                      |
 | `updated_at` | timestamp | not null                      |
