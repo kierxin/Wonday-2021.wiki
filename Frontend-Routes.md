@@ -1,4 +1,5 @@
 # Frontend Routes
+> Note: I wasn't sure how granular to get with these so I just ended up including every single visible element I could think of...?
 
 ## Organization for Frontend Components:
 
@@ -31,6 +32,8 @@
 ## MainComponent (visible only to logged-in users)
 
 > Note: I'll only do `/workspaces/workspaceId` if I'm running ahead of schedule while doing my 3rd or 4th [Wonday MVPs](https://github.com/kierxin/Wonday/wiki/MVP-List). The Workspace components would have very similar Board counterparts (for example, Board also has editable title and description fields, as well as a members list).
+
+> Note: I wasn't sure whether to have a separate path for the Timeline View (as opposed to the Main Table View that's the default for viewing a Board). In my list below, both are accessible at the `/boards/:boardId` path. On Monday.com, the Timeline View has its own path, but to me it makes more sense to just have them both associated with the same path and use conditional rendering to choose which View (component) to display. But maybe there's an important reason why Monday chose to give them unique URLs...? But then, maybe it has to do with the fact that they've got several Views, whereas I would only have the two. Not sure.
 
 * `/boards/:boardId` the main part of the page
     * `workspaceSidebar`
