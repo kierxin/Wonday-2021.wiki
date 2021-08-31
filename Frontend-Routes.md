@@ -1,4 +1,3 @@
-# Frontend Routes
 > Note: I wasn't sure how granular to get with these so I just ended up including every single visible element I could think of...?
 
 ## Organization for Frontend Components:
