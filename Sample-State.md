@@ -1,9 +1,9 @@
 ```JavaScript
 {
 
-  entities: {
+  "entities": {
 
-    users: {
+    "users": {
       "5": {
         "id": 5, 
         "email": "zariah123@verizon.net", 
@@ -32,7 +32,7 @@
       }
     },
 
-    tasks: {
+    "tasks": {
       "24": {
         "id": 24,
         "title": "Reach out to Jenna from partner company about pooling some resources",
@@ -69,7 +69,7 @@
       }
     },
 
-    columns: {
+    "columns": {
       "3": {
         "id": 3,
         "task_id": "84",
@@ -90,7 +90,7 @@
       }
     },
 
-    lists: {
+    "lists": {
       "12": {
         "id": "12",
         "creator_id": 8,
@@ -105,7 +105,7 @@
       }
     },
 
-    boards: {
+    "boards": {
       "11": {
         "id": 11,
         "creator_id": 8,
@@ -120,7 +120,7 @@
       }
     },
 
-    comments: {
+    "comments": {
       "10": {
         "id": 10,
         "author_id": 12,
@@ -135,7 +135,7 @@
       }
     },
 
-    likes: {
+    "likes": {
       "3": {
         "id": 3,
         "user_id": 12,
@@ -148,21 +148,24 @@
       }
     },
 
-    activities: {
+    "activities": {
     },
 
-    workspaces: {
+    "users_tasks": {
+    }
+
+    "workspaces": {
     }
 
   },
 
-  ui: {
+  "ui": {
   },
 
-  session: {
+  "session": {
   },
 
-  errors: {
+  "errors": {
   },
 
 }
