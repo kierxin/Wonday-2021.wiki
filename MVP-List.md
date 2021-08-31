@@ -1,5 +1,3 @@
-# MVP List
-
 Wonday is a clone of [Monday.com](https://monday.com/), a web application that helps teams to effectively manage their work. Projects are represented on boards, which contain grouped lists of tasks that can be created, viewed, updated, and deleted by team members.
 
 ## 1. Hosting on Heroku (0.5 Days)
