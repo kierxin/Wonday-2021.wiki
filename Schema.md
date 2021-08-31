@@ -19,7 +19,6 @@
 |------------------|-----------|-------------------------------|
 | `id`             | integer   | not null, unique, primary key |
 | `title`          | text      | not null, indexed, max: 200   |
-| `type`           | text      | not null, indexed             |
 | `start_date`     | datetime  |                               |
 | `due_date`       | datetime  | indexed                       |
 | `status`         | string    | indexed                       |
