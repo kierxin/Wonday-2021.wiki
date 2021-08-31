@@ -30,10 +30,6 @@
 
 ## MainComponent (visible only to logged-in users)
 
-> Note: I'd only do `/workspaces/workspaceId` if I was somehow running ahead of schedule while doing my 3rd or 4th [Wonday MVPs](https://github.com/kierxin/Wonday/wiki/MVP-List). The Workspace components would have very similar Board counterparts (for example, Board also has editable title and description fields, as well as a members list).
-
-> Note: I wasn't sure whether to have a separate path for the Timeline View (as opposed to the Main Table View). In my list below, both are accessible at the `/boards/:boardId` path. On Monday.com, the Timeline View has its own path, but to me it makes more sense to just have them both associated with the same path and use conditional rendering to choose which View (component) to display.
-
 * `/boards/:boardId` the main part of the page
     * `workspaceSidebar`
         * `workspaceSidebarCollapseBtn`
