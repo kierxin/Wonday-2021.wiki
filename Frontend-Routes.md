@@ -30,9 +30,9 @@
 
 ## MainComponent (visible only to logged-in users)
 
-> Note: I'll only do `/workspaces/workspaceId` if I'm running ahead of schedule while doing my 3rd or 4th [Wonday MVPs](https://github.com/kierxin/Wonday/wiki/MVP-List). The Workspace components would have very similar Board counterparts (for example, Board also has editable title and description fields, as well as a members list).
+> Note: I'll only do `/workspaces/workspaceId` if I'm somehow running ahead of schedule while doing my 3rd or 4th [Wonday MVPs](https://github.com/kierxin/Wonday/wiki/MVP-List). The Workspace components would have very similar Board counterparts (for example, Board also has editable title and description fields, as well as a members list).
 
-> Note: I wasn't sure whether to have a separate path for the Timeline View (as opposed to the Main Table View that's the default for viewing a Board). In my list below, both are accessible at the `/boards/:boardId` path. On Monday.com, the Timeline View has its own path, but to me it makes more sense to just have them both associated with the same path and use conditional rendering to choose which View (component) to display. But maybe there's an important reason why Monday chose to give them unique URLs...? But then, maybe it has to do with the fact that they've got several Views, whereas I would only have the two. Not sure. (Also, I suppose Monday's `boardContentOptionsBar` is different depending on the View, whereas I intend to have the same bar for each View.)
+> Note: I wasn't sure whether to have a separate path for the Timeline View (as opposed to the Main Table View). In my list below, both are accessible at the `/boards/:boardId` path. On Monday.com, the Timeline View has its own path, but to me it makes more sense to just have them both associated with the same path and use conditional rendering to choose which View (component) to display.
 
 * `/boards/:boardId` the main part of the page
     * `workspaceSidebar`
@@ -61,7 +61,23 @@
                 * `boardContentSearchBar`
                 * `filterByPerson`
             * `mainTableViewContent` (IF in Main Table View)
-                * groups
+                * `taskTitleBar` left-sidebar with higher z-index; on horizontal page scroll, has bg-color of white and opacity .9
+                    * `groupHeading`
+                        * `groupDropdownBtn` click to view options
+                            * `groupOptions` collapseThisGroup, collapseAllGroups, selectAllTasks, addGroup, changeGroupColor, deleteGroup
+                        * `groupTitle` text-input; click to edit
+                            * `taskTitle` text-input; must hover for editTaskTitleBtn, then click that to edit title; else, opens _taskModal_
+                            * `editTaskBtn`
+                            * `taskConversationBtn` shows number of comments on task; click to open _taskModal_
+                * `groupColumnsContainer` flexbox; side-scrolls once there's horizontal overflow; gains 100% width on scroll & leaves document flow; lower z-index
+                    * `taskColumnsContainer`
+                        * `taskColumnsHeader` flexbox; identical in width to taskColumnsMain (changing one changes the other also)
+                            * `taskColumnName` text-input; click to edit
+                            * `addColumnsBtn` click to open _addColumnsModal_
+                        * `taskColumnsMain` flexbox; identical in width to taskColumnsHeader (changing one changes the other also)
+                            * `taskColumn` click to open relevant _taskColumnModal_
+                * `addTaskOption` text-input; click to edit
+                    * `addTaskBtn` click to create task
             * `timelineViewContent` (IF in Timeline View)
             * WORK IN PROGRESS! (If this sentence is still here, then I forgot to finish this design doc!)
 
