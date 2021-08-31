@@ -1,4 +1,4 @@
-> Note: I wasn't sure how granular to get with these so I just ended up including every single visible element I could think of...?
+> Note: I wasn't sure how granular to get with these so I just ended up including every single visible element I wanted to include in my clone...?
 
 ## Organization for Frontend Components:
 
