@@ -29,7 +29,7 @@
         "id": 52, 
         "email": "willhercules@gmail.com",
         "full_name": "Hercules Willis"
-      },
+      }
     },
 
     tasks: {
