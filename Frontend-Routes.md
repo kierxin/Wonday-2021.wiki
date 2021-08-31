@@ -36,10 +36,7 @@
         * `workspaceSidebarCollapseBtn`
         * `workspaceSettingsOption` click to go to /workspaces/:workspaceId
         * `addBoardOption` click to open _boardCreationModal_
-        * `kirasAngelListIcon`
-        * `kirasLinkedInIcon`
-        * `kirasGitHubIcon`
-        * `kirasPortfolioIcon`
+        * `kirasNetworkingIcons` (AngelList, LinkedIn, GitHub, Portfolio)
         * `boardsList` click a list item to switch boards
     * `boardContainer` flexbox
         * `boardHeading`
