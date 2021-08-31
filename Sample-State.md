@@ -33,6 +33,16 @@
     },
 
     tasks: {
+      "214": {
+        "id": 214,
+        "title": "Reach out to Jenna from partner company about pooling some resources",
+        "start_date": "08/26/21",
+        "due_date": "08/30/21",
+        "status": "working on it",
+        "priority_level": "medium",
+        "list_id": 18,
+        "board_id": 6,
+      },
     },
 
     columns: {
