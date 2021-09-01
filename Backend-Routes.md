@@ -70,7 +70,7 @@
 
 #### WORKSPACES
 
--   `POST /api/workspaces/:id` a user who doesn't already have a workspace may create one (a board is automatically created to go with it; user is redirected to board's index)
+-   `POST /api/workspaces/:id` a user who doesn't already have a workspace may create one (a board is automatically created to go with it; user is redirected to board's index on workspace creation)
 
 -   `PATCH /api/workspaces/:id` the leader of a workspace may modify that workspace
 
