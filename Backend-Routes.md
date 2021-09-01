@@ -1,6 +1,6 @@
 ## HTML
 
-- `GET /` `StaticPagesController#Root`
+- `GET /` `StaticPagesController#root`
 
 ## API Endpoints
 
