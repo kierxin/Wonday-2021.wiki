@@ -16,18 +16,18 @@
 
 ### `tasks`
 
-| column           | data type | details                       |
-|------------------|-----------|-------------------------------|
-| `id`             | integer   | not null, unique, primary key |
-| `title`          | text      | not null, indexed, max: 200   |
-| `start_date`     | datetime  | indexed                       |
-| `due_date`       | datetime  | indexed                       |
-| `status`         | string    | indexed                       |
-| `words_contained | array     | not null                      |
-| `list_id`        | integer   | not null, indexed             |
-| `board_id`       | integer   | not null, indexed             |
-| `created_at`     | timestamp | not null                      |
-| `created_at`     | timestamp | not null                      |
+| column            | data type | details                       |
+|-------------------|-----------|-------------------------------|
+| `id`              | integer   | not null, unique, primary key |
+| `title`           | text      | not null, indexed, max: 200   |
+| `start_date`      | datetime  | indexed                       |
+| `due_date`        | datetime  | indexed                       |
+| `status`          | string    | indexed                       |
+| `words_contained` | array     | not null                      |
+| `list_id`         | integer   | not null, indexed             |
+| `board_id`        | integer   | not null, indexed             |
+| `created_at`      | timestamp | not null                      |
+| `created_at`      | timestamp | not null                      |
 
 - `list_id` references `lists`
 - `board_id` references `boards`
