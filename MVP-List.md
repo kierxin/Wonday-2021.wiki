@@ -30,9 +30,9 @@ Wonday is a clone of [Monday.com](https://monday.com/), a web application that h
 * in a task's activity log users can see when any user has updated any of the task's columns (they can see the username of the updater, as well as which column was updated and how long ago it was updated)
 
 ## 6. Timeline View (1.5 Days)
-* items from main table are automatically placed onto a timeline
+* tasks from main table are automatically placed onto a timeline
 * user can switch tabs between main table and timeline view
-* timeline view displays each individual's items
+* timeline view displays each individual's tasks
 
 ## 7. Production ReadMe (.5 Days)
 
