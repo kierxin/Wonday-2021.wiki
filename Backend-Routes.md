@@ -60,9 +60,6 @@
 
 #### BOARDS
 
--   `GET  /api/users/:user_id/boards`  each user may view boards they're a part of
-
-
 -   `GET  /api/boards/:id`  if a user is part of a board, they may view that board
 
 -   `POST  /api/boards/:id`  users may create boards
