@@ -176,7 +176,7 @@
         "user_id": 16,
         "task_id": 15
       }
-    }
+    },
 
     "workspaces": {
       "8": {
@@ -202,7 +202,7 @@
   },
 
   "errors": {
-    "login": "Invalid email or password"
+    "login": "Incorrect email or password"
   },
 
 }
