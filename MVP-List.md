@@ -12,7 +12,7 @@ Wonday is a clone of [Monday.com](https://monday.com/), a web application that h
 
 ## 3. Main Table (3 Days)
 * users can create tasks, which are grouped (the groups are also created by the user)
-* tasks have columns: person, status, due date, priority level
+* tasks have columns: people, status, due date
 * task columns can be re-arranged within each group (and can be dragged and dropped to another group)
 * groups & individual tasks within groups can be edited and deleted
 * users can invite more people as team members by entering their email address (a sign-up link is emailed for them)
