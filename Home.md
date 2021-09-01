@@ -1,5 +1,6 @@
 # Welcome to the Wonday wiki!
-This is a full-stack clone of the project management website [Monday.com](https://monday.com/). Technologies used will include Ruby on Rails and React.js.
+This is a full-stack clone of the project management website [Monday.com](https://monday.com/).
+Technologies used will include Ruby on Rails and React.js.
 
 Users may sign up or log in from the landing page. Then, they will be redirected to a Board for their Workspace (which they join or create). On the Board, there are Groups of Tasks, which may be created, edited, and deleted by the user and their teammates.
 
