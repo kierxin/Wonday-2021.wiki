@@ -11,7 +11,8 @@
 | `created_at`      | timestamp | not null                      |
 | `updated_at`      | timestamp | not null                      |
 
-`users` has many-to-many relationships with `tasks` & `boards`
+- `users` has many-to-many relationships with `tasks` & `boards`
+- `workspace_id` references `workspaces`
 
 ### `tasks`
 
@@ -28,6 +29,9 @@
 | `created_at`     | timestamp | not null                      |
 | `created_at`     | timestamp | not null                      |
 
+- `list_id` references `lists`
+- `board_id` references `boards`
+
 ### `columns`
 
 | column       | data type | details                       |
@@ -39,7 +43,8 @@
 | `created_at` | timestamp | not null                      |
 | `updated_at` | timestamp | not null                      |
 
-index on `[:task_id, :id], unique: true`
+- `task_id` references `tasks`
+- index on `[:task_id, :id], unique: true`
 
 ### `lists`
 
@@ -52,7 +57,8 @@ index on `[:task_id, :id], unique: true`
 | `created_at` | timestamp | not null                      |
 | `updated_at` | timestamp | not null                      |
 
-`creator_id` references `users`
+- `creator_id` references `users`
+- `board_id` references `boards`
 
 ### `boards`
 
@@ -66,8 +72,9 @@ index on `[:task_id, :id], unique: true`
 | `created_at`   | timestamp | not null                      |
 | `updated_at`   | timestamp | not null                      |
 
-`creator_id` references `users`
-`columns_list` 
+- `creator_id` references `users`
+- `workspace_id` references `workspaces`
+- `columns_list` uses a data type (array) that's supported by PostgreSQL
 
 ### `comments`
 
@@ -80,7 +87,8 @@ index on `[:task_id, :id], unique: true`
 | `created_at` | timestamp | not null                      |
 | `updated_at` | timestamp | not null                      |
 
-`author_id` references `users`
+- `author_id` references `users`
+- `task_id` references `tasks`
 
 ### `likes`
 
@@ -91,6 +99,9 @@ index on `[:task_id, :id], unique: true`
 | `comment_id` | integer   | not null, indexed             |
 | `created_at` | timestamp | not null                      |
 | `updated_at` | timestamp | not null                      |
+
+- `user_id` references `users`
+- `comment_id` references `comments`
 
 ### `activities`
 
@@ -104,6 +115,9 @@ index on `[:task_id, :id], unique: true`
 | `created_at`  | timestamp | not null                      |
 | `updated_at`  | timestamp | not null                      |
 
+- `user_id` references `users`
+- `task_id` references `tasks`
+
 ### `users_tasks`
 
 | column       | data type | details                       |
@@ -114,7 +128,9 @@ index on `[:task_id, :id], unique: true`
 | `created_at` | timestamp | not null                      |
 | `updated_at` | timestamp | not null                      |
 
-joins table
+- `user_id` references `users`
+- `task_id` references `tasks`
+- this is a _joins table_
 
 ### `workspaces`
 
@@ -126,4 +142,6 @@ joins table
 | `created_at` | timestamp | not null                      |
 | `updated_at` | timestamp | not null                      |
 
-joins table
+- `leader_id` references `users`
+- `board_id` references `boards`
+- this is a _joins table_
