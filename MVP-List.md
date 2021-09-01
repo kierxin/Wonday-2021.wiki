@@ -10,12 +10,12 @@ Wonday is a clone of [Monday.com](https://monday.com/), a web application that h
 * when signing up, users will enter full name, email, screen name, & use case
 * error messages will be generated for invalid signup form input, & for invalid login credentials
 
-## 3. Main Table (3 Days)
+## 3. Main Table (Board) (3 Days)
 * users can create tasks, which are grouped (the groups are also created by the user)
 * tasks have columns: people, status, due date
 * task columns can be re-arranged within each group (and can be dragged and dropped to another group)
 * groups and individual tasks within groups can be edited and deleted
-* users can invite more people as team members by entering their email address (a sign-up link is emailed for them)
+* users can invite more people as team members to a board by entering their email address (a sign-up link is emailed for them)
 
 ## 4. Fancier Features of Main Table (2 Days)
 * groups can be collapsed
