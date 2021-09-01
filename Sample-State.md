@@ -197,9 +197,11 @@
   },
 
   "session": {
+    "current_user": 12
   },
 
   "errors": {
+    "login": "Incorrect email or password"
   },
 
 }
