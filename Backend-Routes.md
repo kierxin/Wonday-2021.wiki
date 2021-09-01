@@ -16,8 +16,6 @@
 
 -   `GET  /api/tasks/:task_id/users`  return list of users assigned to a specific task
 
--   `GET  /api/teams/:team_id/users`  return list of users on a particular team
-
 -   `GET  /api/projects/project_id/users`  return list of users working on a specific project
 
 -   `POST  /api/users`  sign up a new user; if referred via email, redirect to project; else, direct to make new project
@@ -64,7 +62,6 @@
 
 -   `GET  /api/users/:user_id/projects`  each user may view projects they're a part of
 
--   `GET  /api/teams/:team_id/projects`  members of a team may view their team's projects
 
 -   `GET  /api/projects/:id`  if a user is part of a project, they may view that project
 
@@ -73,16 +70,6 @@
 -   `PATCH  /api/projects/:id`  a project's creator may modify that project
 
 -   `DELETE  /api/projects/:id`  a project's creator may delete that project
-
-#### TEAMS
-
--   `GET  /api/users/:user_id/teams`  each user may view teams they belong to
-
--   `GET  /api/teams/:id`  members of a team may view their team
-
--   `POST  /api/teams/:id`  users may create teams
-
--   `PATCH  /api/teams/:id`  a team's leader may modify that team
 
 #### COMMENTS
 
