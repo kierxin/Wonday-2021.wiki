@@ -23,7 +23,6 @@
 | `start_date`     | datetime  | indexed                       |
 | `due_date`       | datetime  | indexed                       |
 | `status`         | string    | indexed                       |
-| `priority_level` | string    | indexed                       |
 | `list_id`        | integer   | not null, indexed             |
 | `board_id`       | integer   | not null, indexed             |
 | `created_at`     | timestamp | not null                      |
