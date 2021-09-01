@@ -29,11 +29,10 @@ Wonday is a clone of [Monday.com](https://monday.com/), a web application that h
 * each comment shows who's liked & seen the comment, & how long ago it was posted
 * in a task's activity log users can see when any user has updated any of the task's columns
 
-## 6. Timeline View (2 Days)
+## 6. Timeline View (1.5 Days)
 * items from main table are automatically placed onto a timeline
 * user can switch tabs between main table & timeline view
 * timeline view displays each individual's items
-* items can be edited & created from timeline view
 
 ## 7. Production ReadMe (.5 Days)
 
