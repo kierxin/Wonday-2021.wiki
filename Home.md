@@ -2,9 +2,9 @@
 This is a full-stack clone of the work management website [Monday.com](https://monday.com/).
 Technologies used will include Ruby on Rails and React.js.
 
-Users may sign up or log in from the landing page. Then, they will be redirected to a Board for their Workspace (which they join or create). On the Board, there are Groups of Tasks, which may be created, edited, and deleted by the user and their teammates.
+On Wonday, users will be able to collaborate with other users who are part of the same Workspace. Each workspace contains Boards, where collaborators may create, edit, and delete tasks and groups of tasks.
 
-Other pages of this wiki contain more specifics:
+See other pages of this wiki for more details:
 
 * [MVP List](https://github.com/kierxin/Wonday/wiki/MVP-List)
 * [Schema](https://github.com/kierxin/Wonday/wiki/Schema)
