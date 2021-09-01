@@ -20,7 +20,9 @@
 
 -   `POST  /api/users`  sign up a new user; if referred via email, redirect to board; else, direct to make new workspace
 
--   `PATCH  /api/users/id`  edit a user (only if @user == current_user)
+-   `PATCH  /api/users/:id`  edit a user (only if @user == current_user)
+
+-   `DELETE  /api/users/:id`  a user may delete their own account
 
 #### TASKS
 
@@ -70,11 +72,11 @@
 
 #### WORKSPACES
 
--   `POST /api/workspaces/:id` a user who doesn't already have a workspace may create one (a board is automatically created to go with it; user is redirected to board's index on workspace creation)
+-   `POST  /api/workspaces/:id` a user who doesn't already have a workspace may create one (a board is automatically created to go with it; user is redirected to board's index on workspace creation)
 
--   `PATCH /api/workspaces/:id` the leader of a workspace may modify that workspace
+-   `PATCH  /api/workspaces/:id` the leader of a workspace may modify that workspace
 
--   `DELETE /api/workspaces/:id` the leader of a workspace may delete it
+-   `DELETE  /api/workspaces/:id` the leader of a workspace may delete it
 
 #### COMMENTS
 
