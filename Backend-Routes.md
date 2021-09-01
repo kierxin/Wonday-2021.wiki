@@ -12,13 +12,13 @@
 
 #### USERS
 
--   `GET  /api/users/:id`  if @user == current_user, shows user's most recently viewed project
+-   `GET  /api/users/:id`  if @user == current_user, shows user's most recently viewed board
 
 -   `GET  /api/tasks/:task_id/users`  return list of users assigned to a specific task
 
--   `GET  /api/projects/project_id/users`  return list of users working on a specific project
+-   `GET  /api/boards/board_id/users`  return list of users working on a specific board
 
--   `POST  /api/users`  sign up a new user; if referred via email, redirect to project; else, direct to make new project
+-   `POST  /api/users`  sign up a new user; if referred via email, redirect to board; else, direct to make new workspace
 
 -   `PATCH  /api/users/id`  edit a user (only if @user == current_user)
 
@@ -26,7 +26,7 @@
 
 -   `GET  /api/users/:user_id/tasks`  users may filter tasks by user assigned to do them
 
--   `GET  /api/projects/:project_id/tasks`  view all of a project's tasks
+-   `GET  /api/boards/:board_id/tasks`  view all of a board's tasks
 
 -   `POST  /api/lists/:list_id/tasks/:id`  users may create tasks, which are grouped in lists
 
@@ -50,26 +50,26 @@
 
 #### LISTS
 
--   `GET  /api/projects/:project_id/lists`  projects appear as lists of tasks
+-   `GET  /api/boards/:board_id/lists`  boards appear as lists of tasks
 
--   `POST  /api/projects/:project_id/lists/:id`  users may create lists in a project
+-   `POST  /api/boards/:board_id/lists/:id`  users may create lists in a board
 
--   `PATCH  /api/projects/:project_id/lists/:id`  users may modify lists in a project
+-   `PATCH  /api/boards/:board_id/lists/:id`  users may modify lists in a board
 
--   `DELETE  /api/projects/:project_id/lists/:id`  users may delete lists in a project
+-   `DELETE  /api/boards/:board_id/lists/:id`  users may delete lists in a board
 
-#### PROJECTS
+#### BOARDS
 
--   `GET  /api/users/:user_id/projects`  each user may view projects they're a part of
+-   `GET  /api/users/:user_id/boards`  each user may view boards they're a part of
 
 
--   `GET  /api/projects/:id`  if a user is part of a project, they may view that project
+-   `GET  /api/boards/:id`  if a user is part of a board, they may view that board
 
--   `POST  /api/projects/:id`  users may create projects
+-   `POST  /api/boards/:id`  users may create boards
 
--   `PATCH  /api/projects/:id`  a project's creator may modify that project
+-   `PATCH  /api/boards/:id`  a board's creator may modify that board
 
--   `DELETE  /api/projects/:id`  a project's creator may delete that project
+-   `DELETE  /api/boards/:id`  a board's creator may delete that board
 
 #### COMMENTS
 
@@ -77,9 +77,9 @@
 
 -   `POST  /api/task/:task_id/comments/:id`  users may comment on a task
 
--   `PATCH  /api/task/:task_id/comments/:id`  users may edit their own comments / and the project leader may edit all comments
+-   `PATCH  /api/task/:task_id/comments/:id`  users may edit their own comments / and the board leader may edit all comments
 
--   `DELETE  /api/task/:task_id/comments/:id`  users may delete their own comments / and the project leader may delete all comments
+-   `DELETE  /api/task/:task_id/comments/:id`  users may delete their own comments / and the board leader may delete all comments
 
 #### LIKES
 
