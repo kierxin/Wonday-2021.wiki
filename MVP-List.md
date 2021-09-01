@@ -37,6 +37,7 @@ Wonday is a clone of [Monday.com](https://monday.com/), a web application that h
 ## 7. Production ReadMe (.5 Days)
 
 ## Bonuses
+* users can edit a task's timeline by dragging either end of the task on the Timeline view
 * entire app searchable
 * additional permissions settings for boards and columns 
     * otherwise, a leader/creator may edit and delete boards; and for tasks, everyone who can see it may also delete or edit
