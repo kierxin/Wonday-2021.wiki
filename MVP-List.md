@@ -10,7 +10,7 @@ Wonday is a clone of [Monday.com](https://monday.com/), a web application that h
 * when signing up, users will enter full name, email, screen name, & use case
 * error messages will be generated for invalid signup form input, & for invalid login credentials
 
-## 3. Main Table (4 Days)
+## 3. Main Table (3 Days)
 * users can create tasks, which are grouped (the groups are also created by the user)
 * tasks have columns: person, status, due date, priority level, time tracking
 * task columns can be re-arranged within each group (and can be dragged and dropped to another group)
@@ -23,7 +23,7 @@ Wonday is a clone of [Monday.com](https://monday.com/), a web application that h
 * groups & tasks can be mass edited through selection
 * the entire main table can be filtered to just display a list of tasks assigned to one specific person
 
-## 5. Each Task Has Its Own Overview Popup (3 Days)
+## 5. Each Task Has Its Own Overview Popup (2 Days)
 * users can click on a task to view a popup window specific to the task; two sections: comments & activity log
 * each comment can be edited, deleted, liked
 * each comment shows who's liked & seen the comment, & how long ago it was posted
