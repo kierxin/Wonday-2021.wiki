@@ -68,6 +68,14 @@
 
 -   `DELETE  /api/boards/:id`  a board's creator may delete that board
 
+#### WORKSPACES
+
+-   `POST /api/workspaces/:id` a user who doesn't already have a workspace may create one
+
+-   `PATCH /api/workspaces/:id` the leader of a workspace may modify that workspace
+
+-   `DELETE /api/workspaces/:id` the leader of a workspace may delete it
+
 #### COMMENTS
 
 -   `GET  /api/task/:task_id/comments`  clicking a task pops open a window that displays all comments on the task
