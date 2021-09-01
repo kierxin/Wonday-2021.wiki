@@ -27,7 +27,7 @@ Wonday is a clone of [Monday.com](https://monday.com/), a web application that h
 * users can click on a task to view a modal specific to the task; two sections: comments & activity log
 * each comment can be edited, deleted, liked (however, users are unable to reply to specific comments)
 * each comment shows who's liked the comment, and how long ago it was posted
-* in a task's activity log users can see when any user has updated any of the task's columns (they can see the username of the updater, as well as the column updated and how long ago it was updated)
+* in a task's activity log users can see when any user has updated any of the task's columns (they can see the username of the updater, as well as which column was updated and how long ago it was updated)
 
 ## 6. Timeline View (1.5 Days)
 * items from main table are automatically placed onto a timeline
