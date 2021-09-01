@@ -1,4 +1,4 @@
-Wonday is a clone of [Monday.com](https://monday.com/), a web application that helps teams to effectively manage their work. Projects are represented on boards, which contain grouped lists of tasks that can be created, viewed, updated, and deleted by team members.
+Wonday is a clone of [Monday.com](https://monday.com/), a web application that helps teams to effectively manage their work. Projects are represented on Boards, which contain grouped lists of tasks that can be created, viewed, updated, and deleted by team members.
 
 ## 1. Hosting on Heroku (0.5 Days)
 
@@ -38,5 +38,5 @@ Wonday is a clone of [Monday.com](https://monday.com/), a web application that h
 
 ## Bonuses
 * entire app searchable
-* permissions settings for projects and columns
+* additional permissions settings for boards and columns (otherwise, a leader/creator may edit and delete boards; and for tasks, everyone who can see it may also delete or edit)
 * integration/automation
