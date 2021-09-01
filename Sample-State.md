@@ -194,6 +194,7 @@
   },
 
   "ui": {
+    "loading": false
   },
 
   "session": {
