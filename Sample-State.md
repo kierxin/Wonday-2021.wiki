@@ -202,7 +202,7 @@
   },
 
   "errors": {
-    "login": "Incorrect email or password"
+    "login": "Invalid email or password"
   },
 
 }
