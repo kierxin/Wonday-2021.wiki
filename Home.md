@@ -2,7 +2,7 @@
 
 # Welcome to the Wonday wiki!
 This is a full-stack clone of the work management website [Monday.com](https://monday.com/).
-Technologies used will include Ruby on Rails and React.js.
+Technologies used will include Ruby on Rails, React, and Redux.
 
 On Wonday, users will be able to collaborate with other users who are part of the same Workspace. Each workspace contains Boards, where collaborators may create, edit, and delete tasks and groups of tasks.
 
