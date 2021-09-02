@@ -30,7 +30,7 @@
 
 -   `GET  /api/boards/:board_id/tasks`  view all of a board's tasks
 
--   `POST  /api/lists/:list_id/tasks/:id`  users may create tasks, which are grouped in lists
+-   `POST  /api/lists/:list_id/tasks`  users may create tasks, which are grouped in lists
 
 -   `PATCH  /api/lists/:list_id/tasks/:id`  users may modify tasks, which are grouped in lists
 
@@ -38,7 +38,7 @@
 
 #### COLUMNS
 
--   `POST  /api/tasks/task_id/columns/:id`  users may create columns, which belong to tasks
+-   `POST  /api/tasks/task_id/columns`  users may create columns, which belong to tasks
 
 -   `PATCH  /api/tasks/task_id/columns/:id`  users may modify columns, which belong to tasks
 
@@ -54,7 +54,7 @@
 
 -   `GET  /api/boards/:board_id/lists`  boards appear as lists of tasks
 
--   `POST  /api/boards/:board_id/lists/:id`  users may create lists in a board
+-   `POST  /api/boards/:board_id/lists`  users may create lists in a board
 
 -   `PATCH  /api/boards/:board_id/lists/:id`  users may modify lists in a board
 
@@ -64,7 +64,7 @@
 
 -   `GET  /api/boards/:id`  if a user is part of a board, they may view that board
 
--   `POST  /api/boards/:id`  users may create boards
+-   `POST  /api/boards`  users may create boards
 
 -   `PATCH  /api/boards/:id`  a board's creator may modify that board
 
@@ -72,7 +72,7 @@
 
 #### WORKSPACES
 
--   `POST  /api/workspaces/:id` a user who doesn't already have a workspace may create one (a board is automatically created to go with it; user is redirected to board's index on workspace creation)
+-   `POST  /api/workspaces` a user who doesn't already have a workspace may create one (a board is automatically created to go with it; user is redirected to board's index on workspace creation)
 
 -   `PATCH  /api/workspaces/:id` the leader of a workspace may modify that workspace
 
@@ -82,7 +82,7 @@
 
 -   `GET  /api/task/:task_id/comments`  clicking a task pops open a window that displays all comments on the task
 
--   `POST  /api/task/:task_id/comments/:id`  users may comment on a task
+-   `POST  /api/task/:task_id/comments`  users may comment on a task
 
 -   `PATCH  /api/task/:task_id/comments/:id`  users may edit their own comments / and the board leader may edit all comments
 
