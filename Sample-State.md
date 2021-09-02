@@ -7,8 +7,8 @@
       5: {
         id: 5, 
         email: "zariah123@verizon.net", 
-        full_name: "Zariah Hopper",
-        workspace_id: 2
+        fullName: "Zariah Hopper",
+        workspaceId: 2
       },
       9: {
         id: 9, 
@@ -17,18 +17,18 @@
       12: {
         id: 12, 
         email: "leslie_rau@yahoo.com", 
-        full_name: "Leslie Rau",
-        workspace_id: 5
+        fullName: "Leslie Rau",
+        workspaceId: 5
       },
       8: {
         id: 8, 
         email: "humberto@organi.test",
-        workspace_id: 2
+        workspaceId: 2
       },
       15: {
         id: 15, 
         email: "willhercules@gmail.com",
-        full_name: "Hercules Willis"
+        fullName: "Hercules Willis"
       }
     },
 
@@ -36,56 +36,56 @@
       24: {
         id: 24,
         title: "Reach out to Jenna from partner company about pooling some resources",
-        start_date: "08/26/21",
-        due_date: "08/30/21",
+        startDate: "08/26/21",
+        dueDate: "08/30/21",
         status: "working on it",
-        words_contained: ["reach", "out", "to", "Jenna", "from", "partner", "company", "about", "pooling", "some", "resources", "working", "on", "it", "August"],
-        list_id: 18,
-        board_id: 6,
+        wordsContained: ["reach", "out", "to", "Jenna", "from", "partner", "company", "about", "pooling", "some", "resources", "working", "on", "it", "August"],
+        listId: 18,
+        boardId: 6,
       },
       7: {
         id: 7,
         title: "Complete wireframe for new app concept",
-        words_contained: ["complete", "wireframe", "for", "new", "app", "concept"],
-        list_id: 3,
-        board_id: 6,
+        wordsContained: ["complete", "wireframe", "for", "new", "app", "concept"],
+        listId: 3,
+        boardId: 6,
       },
       12: {
         id: 12,
         title: "Email tech support about resolving software issue",
         status: "done",
-        words_contained: ["email", "tech", "support", "about", "resolving", "software", "issue", "done"],
-        list_id: 2,
-        board_id: 11,
+        wordsContained: ["email", "tech", "support", "about", "resolving", "software", "issue", "done"],
+        listId: 2,
+        boardId: 11,
       },
       29: {
         id: 29,
         title: "Figure out why device side light doesn't turn off when expected",
-        start_date: "08/26/21",
-        due_date: "09/30/21",
+        startDate: "08/26/21",
+        dueDate: "09/30/21",
         status: "stuck",
-        words_contained: ["figure", "out", "why", "device", "side", "light", "doesn't", "turn", "off", "when", "expected", "August", "September", "stuck"],
-        list_id: 5,
-        board_id: 2,
+        wordsContained: ["figure", "out", "why", "device", "side", "light", "doesn't", "turn", "off", "when", "expected", "August", "September", "stuck"],
+        listId: 5,
+        boardId: 2,
       }
     },
 
     columns: {
       3: {
         id: 3,
-        task_id: 84,
+        taskId: 84,
         type: "status",
         restricted: "false"
       },
       5: {
         id: 5,
-        task_id: 12,
+        taskId: 12,
         type: "timeline",
         restricted: "true"
       },
       2: {
         id: 2,
-        task_id: 29,
+        taskId: 29,
         type: "people",
         restricted: "true"
       }
@@ -94,29 +94,29 @@
     lists: {
       12: {
         id: 12,
-        creator_id: 8,
+        creatorId: 8,
         color: "green",
-        board_id: 11
+        boardId: 11
       },
       6: {
         id: 6,
-        creator_id: 12,
+        creatorId: 12,
         color: "yellow",
-        board_id: 4
+        boardId: 4
       }
     },
 
     boards: {
       11: {
         id: 11,
-        creator_id: 8,
-        workspace_id: 3,
+        creatorId: 8,
+        workspaceId: 3,
         name: "September Project"
       },
       6: {
         id: 6,
-        creator_id: 5,
-        workspace_id: 2,
+        creatorId: 5,
+        workspaceId: 2,
         name: "Ant Colony Game"
       }
     },
@@ -124,14 +124,14 @@
     comments: {
       10: {
         id: 10,
-        author_id: 12,
-        task_id: 19,
+        authorId: 12,
+        taskId: 19,
         body: "This is a great idea! Maybe we could even make it possible for users to edit their own stuff."
       },
       23: {
         id: 23,
-        author_id: 8,
-        task_id: 19,
+        authorId: 8,
+        taskId: 19,
         body: "Glad this was brought up - I'll get right on it."
       }
     },
@@ -139,56 +139,56 @@
     likes: {
       3: {
         id: 3,
-        user_id: 12,
-        comment_id: 16
+        userId: 12,
+        commentId: 16
       },
       18: {
         id: 18,
-        user_id: 5,
-        comment_id: 13
+        userId: 5,
+        commentId: 13
       }
     },
 
     activities: {
       16: {
         id: 16,
-        user_id: 12,
-        task_id: 7,
-        time_ago: "3d",
+        userId: 12,
+        taskId: 7,
+        timeAgo: "3d",
         description: "Leslie Rau - Timeline - Update"
       },
       4: 
         id: 4,
-        user_id: 22,
-        task_id: 13,
-        time_ago: "16h",
+        userId: 22,
+        taskId: 13,
+        timeAgo: "16h",
         description: "Thomas Smith - Status - Delete"
       }
     },
 
-    users_tasks: {
+    usersTasks: {
       14: {
         id: 14,
-        user_id: 7,
-        task_id: 3
+        userId: 7,
+        taskId: 3
       },
       2: {
         id: 2,
-        user_id: 16,
-        task_id: 15
+        userId: 16,
+        taskId: 15
       }
     },
 
     workspaces: {
       8: {
         id: 8,
-        leader_id: 12,
-        board_id: 3
+        leaderId: 12,
+        boardId: 3
       },
       11: {
         id: 11,
-        leader_id: 4,
-        board_id: 13
+        leaderId: 4,
+        boardId: 13
       }
     }
 
@@ -199,7 +199,7 @@
   },
 
   session: {
-    current_user: 12
+    currentUser: 12
   },
 
   errors: {
