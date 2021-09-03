@@ -24,12 +24,14 @@
 | `due_date`        | datetime  | indexed                       |
 | `status`          | string    | indexed                       |
 | `words_contained` | array     | not null                      |
-| `list_id`         | integer   | not null, indexed             |
+| `creator_id`      | integer   | not null, indexed             |
+| `group_id`        | integer   | not null, indexed             |
 | `board_id`        | integer   | not null, indexed             |
 | `created_at`      | timestamp | not null                      |
 | `created_at`      | timestamp | not null                      |
 
-- `list_id` references `lists`
+- `creator_id` references `users`
+- `group_id` references `groups`
 - `board_id` references `boards`
 - array is a data type supported by PostgreSQL
 - `words_contained` enables easy searching of the task's board; it's just an array containing words that appear in the task's title and columns
@@ -48,35 +50,33 @@
 - `task_id` references `tasks`
 - index on `[:task_id, :id], unique: true`
 
-### `lists`
+### `groups`
 
 | column       | data type | details                       |
 |--------------|-----------|-------------------------------|
 | `id`         | integer   | not null, unique, primary key |
-| `creator_id` | integer   | not null, indexed             |
 | `color`      | string    | not null, indexed             |
 | `board_id`   | integer   | not null, indexed             |
 | `created_at` | timestamp | not null                      |
 | `updated_at` | timestamp | not null                      |
 
-- `creator_id` references `users`
 - `board_id` references `boards`
 
 ### `boards`
 
-| column         | data type | details                       |
-|----------------|-----------|-------------------------------|
-| `id`           | integer   | not null, unique, primary key |
-| `creator_id`   | integer   | not null, indexed             |
-| `workspace_id` | integer   | not null, indexed             |
-| `name`         | string    | not null, indexed             |
-| `columns_list` | array     | not null, indexed             |
-| `created_at`   | timestamp | not null                      |
-| `updated_at`   | timestamp | not null                      |
+| column             | data type | details                       |
+|--------------------|-----------|-------------------------------|
+| `id`               | integer   | not null, unique, primary key |
+| `leaders_ids`      | integer   | not null, indexed             |
+| `workspace_id`     | integer   | not null, indexed             |
+| `name`             | string    | not null, indexed             |
+| `columns_in_use`   | array     | not null, indexed             |
+| `created_at`       | timestamp | not null                      |
+| `updated_at`       | timestamp | not null                      |
 
-- `creator_id` references `users`
+- `leaders_ids` is an array of the IDs of a workspace's users who have permissions that other users don't have; it is _not_ a foreign key
 - `workspace_id` references `workspaces`
-- `columns_list` uses a data type (array) that's supported by PostgreSQL
+- `columns_in_use` uses a data type (array) that's supported by PostgreSQL
 
 ### `comments`
 
@@ -136,14 +136,14 @@
 
 ### `workspaces`
 
-| column       | data type | details                       |
-|--------------|-----------|-------------------------------|
-| `id`         | integer   | not null, unique, primary key |
-| `leader_id`  | integer   | not null, indexed             |
-| `board_id`   | integer   | not null, indexed             |
-| `created_at` | timestamp | not null                      |
-| `updated_at` | timestamp | not null                      |
+| column        | data type | details                       |
+|---------------|-----------|-------------------------------|
+| `id`          | integer   | not null, unique, primary key |
+| `leaders_ids` | array     | not null, indexed             |
+| `board_id`    | integer   | not null, indexed             |
+| `created_at`  | timestamp | not null                      |
+| `updated_at`  | timestamp | not null                      |
 
-- `leader_id` references `users`
+- `leaders_ids` is an array of the IDs of a workspace's users who have permissions that other users don't have; it is _not_ a foreign key
 - `board_id` references `boards`
 - this is a _joins table_
