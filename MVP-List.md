@@ -7,7 +7,7 @@ Wonday is a clone of [Monday.com](https://monday.com/), a web application that h
 * already logged-in users get auto-redirected to their project's page ("board")
 * users that are not logged in may only view the landing page
 * a demo account will be available for quick login; has same capabilities as any logged-in user
-* when signing up, users will enter full name, email, screen name, and use case on a single sign-up page (rather than multi-page auth)
+* when signing up, users will enter full name, email, and password on a single sign-up page (rather than multi-page auth)
 * error messages will be generated for invalid signup form input, and for invalid login credentials
 
 ## 3. Workspaces and Boards (2 Days)
