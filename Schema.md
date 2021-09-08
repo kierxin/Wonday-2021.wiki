@@ -140,10 +140,8 @@
 |---------------|-----------|-------------------------------|
 | `id`          | integer   | not null, unique, primary key |
 | `leaders_ids` | array     | not null, indexed             |
-| `board_id`    | integer   | not null, indexed             |
 | `created_at`  | timestamp | not null                      |
 | `updated_at`  | timestamp | not null                      |
 
 - `leaders_ids` is an array of the IDs of a workspace's users who have permissions that other users don't have; it is _not_ a foreign key
-- `board_id` references `boards`
 - this is a _joins table_
