@@ -24,7 +24,7 @@
 * `/login`
     * `login form`
 * `/signup`
-    * `signup form` on successful submit, automatically creates a new workspace and board for the user, unless they were invited to a specific board via an email invite link
+    * `signup form` on successful submit, automatically creates a new workspace (and a board for that workspace) for the user, unless they were invited to a specific board via an email invite link
 
 ***
 
