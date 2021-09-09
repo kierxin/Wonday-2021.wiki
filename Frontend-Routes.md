@@ -24,13 +24,12 @@
 * `/login`
     * `login form`
 * `/signup`
-    * `signup form` on successful submit, redirects to `/addWorkspace` unless user already has a workspace
+    * `signup form` on successful submit, automatically creates a new workspace and board for the user, unless they were invited to a specific board via an email invite link
 
 ***
 
 ## MainComponent (visible only to logged-in users)
 
-* `/addWorkspace` only shown to logged-in users who don't have a workspace; to join existing workspace, user must receive and accept email invite
 * `/boards/:boardId` the main part of the page
     * `workspaceSidebar`
         * `workspaceSidebarCollapseBtn`
