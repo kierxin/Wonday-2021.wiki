@@ -1,4 +1,4 @@
-## [Live](https://github.com/kierxin/Wonday/wiki/Home/)
+## [Live](https://wonday-clone-of-monday.herokuapp.com/#/ https://wonday-clone-of-monday.herokuapp.com/#/)
 
 # Welcome to the Wonday wiki!
 This is a full-stack clone of the work management website [Monday.com](https://monday.com/).
