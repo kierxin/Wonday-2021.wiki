@@ -24,15 +24,11 @@
 | `due_date`        | datetime  | indexed                       |
 | `status`          | string    | indexed                       |
 | `words_contained` | array     | not null                      |
-| `creator_id`      | integer   | not null, indexed             |
 | `group_id`        | integer   | not null, indexed             |
-| `board_id`        | integer   | not null, indexed             |
 | `created_at`      | timestamp | not null                      |
 | `created_at`      | timestamp | not null                      |
 
-- `creator_id` references `users`
 - `group_id` references `groups`
-- `board_id` references `boards`
 - array is a data type supported by PostgreSQL
 - `words_contained` enables easy searching of the task's board; it's just an array containing words that appear in the task's title and columns
 
